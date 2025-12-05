@@ -1,0 +1,97 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #ffffff;
+  color: #333;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+}
+
+.container {
+  background: #f9f9f9;
+  border-radius: 12px;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+  padding: 30px;
+  width: 340px;
+  text-align: center;
+  transition: all 0.3s ease;
+}
+
+.container:hover {
+  transform: scale(1.02);
+}
+
+h1 {
+  margin-bottom: 20px;
+  color: #444;
+}
+
+#rate-info {
+  font-size: 0.9em;
+  color: #777;
+  margin-bottom: 10px;
+}
+
+input, select, button {
+  width: 100%;
+  padding: 10px;
+  margin: 8px 0;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  font-size: 1em;
+  outline: none;
+}
+
+input:focus, select:focus {
+  border-color: #667eea;
+  box-shadow: 0 0 5px rgba(102,126,234,0.3);
+}
+
+button {
+  background: #667eea;
+  color: white;
+  font-weight: bold;
+  border: none;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+button:hover {
+  background: #5a5add;
+}
+
+#result {
+  margin-top: 15px;
+  background: #e9ecff;
+  padding: 10px;
+  border-radius: 8px;
+  display: none;
+  font-weight: bold;
+  color: #444;
+}
+
+#history {
+  margin-top: 20px;
+  font-size: 0.9em;
+  color: #555;
+  text-align: left;
+}
+
+.hist-item {
+  background: #ffffff;
+  border: 1px solid #eee;
+  margin-top: 5px;
+  padding: 5px;
+  border-radius: 6px;
+}
+
+#clearHistory {
+  background: #ff4d4d;
+  margin-top: 10px;
+}
+
+#clearHistory:hover {
+  background: #e63939;
+}
